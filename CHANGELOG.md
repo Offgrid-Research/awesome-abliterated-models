@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added Wa1k3r's Qwen3.8 27B CODER GGUF with a pinned download, and listed LexiSuite in the local model guide after a community suggestion.
+
 ## 1.0.0
 
 - Initial index: 6 hosted uncensored and abliterated variants across DeepSeek, GLM, Kimi and Gemma, with rates from the live catalogue.

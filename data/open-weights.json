@@ -4,6 +4,12 @@
   "note": "Downloads and likes are the values returned by the Hugging Face API. Downloads are not a benchmark score. Follow the model card for license terms.",
   "builds": [
     {
+      "repoId": "Wa1k3r/Qwen3.8-27b-CODER-4q_xs-24GB-262k-Optimalcardfit",
+      "family": "Qwen", "format": "GGUF", "downloads": 68, "likes": 3,
+      "baseModel": "Qwen/Qwen3.8-27B", "license": "apache-2.0", "revision": "fdc29e2c3744724a171adea3141c4a59f3fcb2d9",
+      "note": "The publisher describes this ungated Qwen3.8 27B CODER build as abliterated and quantized with LexiPanel. The GGUF includes the model's draft head. The model card documents the publisher's llama.cpp setup on a Radeon RX 7900 XTX, not a general 24 GB fit guarantee."
+    },
+    {
       "repoId": "mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF",
       "family": "Qwen", "format": "GGUF", "downloads": 203766, "likes": 45,
       "baseModel": "huihui-ai/Huihui-Qwen3.5-4B-abliterated", "license": "apache-2.0", "revision": "9d3aebb998fcf084086a3d1c60c31035fcfbf8e1",

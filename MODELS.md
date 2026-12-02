@@ -83,3 +83,4 @@ Browse by family, then by downloads. Formats and license labels refer to the lin
 | [huihui-ai/Huihui-Qwen3.8-27B-abliterated](models/huihui-ai-Huihui-Qwen3.8-27B-abliterated/README.md) · [HF](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated) | safetensors | 254,093 |
 | [mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF](models/mradermacher-Huihui-Qwen3.5-4B-abliterated-GGUF/README.md) · [HF](https://huggingface.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF) | GGUF | 203,766 |
 | [lyf/Qwen3.8-27B-Huihui-Abliterated-NInfer-NVFP4](models/lyf-Qwen3.8-27B-Huihui-Abliterated-NInfer-NVFP4/README.md) · [HF](https://huggingface.co/lyf/Qwen3.8-27B-Huihui-Abliterated-NInfer-NVFP4) | NInfer | 1,581 |
+| [Wa1k3r/Qwen3.8-27b-CODER-4q_xs-24GB-262k-Optimalcardfit](models/Wa1k3r-Qwen3.8-27b-CODER-4q_xs-24GB-262k-Optimalcardfit/README.md) · [HF](https://huggingface.co/Wa1k3r/Qwen3.8-27b-CODER-4q_xs-24GB-262k-Optimalcardfit) | GGUF | 68 |

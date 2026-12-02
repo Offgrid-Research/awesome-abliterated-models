@@ -17,6 +17,8 @@ The [full Qwen index](../../MODELS.md#qwen) lists all tracked builds. Downloads 
 
 Huihui's **Q4_K GGUF** is **16.8 GB**. The **NInfer v3** file is **21.5 GB** and needs a different runtime. The **source safetensors** total **55.6 GB**. [Compare the actual files](../../CHECKPOINTS.md#download-size-by-build) before deciding which format to use.
 
+Wa1k3r's [Qwen3.8 27B CODER GGUF](../../models/Wa1k3r-Qwen3.8-27b-CODER-4q_xs-24GB-262k-Optimalcardfit/README.md) is an abliterated coding build made with LexiPanel. It's a single **18.3 GB** download with a built-in draft head. The publisher's long-context setup is specific to their Radeon RX 7900 XTX and llama.cpp settings.
+
 ## What is Qwen3.8 27B good for?
 
 Try it as a local generalist for chat, summarizing notes, and small code explanations. Start with the Q4_K GGUF if you have room beyond the **16.8 GB** weight file for context and runtime overhead. Compare it with [Gemma 4 26B](../gemma/README.md#is-gemma-4-26b-good-for-roleplay) if the main job is character dialogue, and with the hosted coding models if passing tests matters more than running locally.

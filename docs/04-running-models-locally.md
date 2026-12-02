@@ -13,3 +13,7 @@ Start with a [Hugging Face checkpoint](../MODELS.md#hugging-face-checkpoints), n
 | A Kimi K3.1 Pro edit | [Kimi checkpoints](../MODELS.md#kimi) | Weight shard sizes and publisher instructions; don't assume it will fit on a desktop |
 
 File size is a starting point, not a memory budget. Allow room for the runtime and for the KV cache at your chosen context length. For a split checkpoint, count all the shards you need. Check the publisher's terms and any applicable base-model terms before redistributing weights.
+
+## Community tools
+
+- [LexiSuite](https://github.com/W61k3r/LexiSuite-Releases) is a proprietary local AI platform. Its LexiPanel interface includes an Abliteration Lab, documented in the [project's release notes](https://lexipanel.com/docs/Release-Notes.html). If you're looking for a model file rather than the platform, see Wa1k3r's [Qwen3.8 27B CODER GGUF](../models/Wa1k3r-Qwen3.8-27b-CODER-4q_xs-24GB-262k-Optimalcardfit/README.md), which has a publisher-documented llama.cpp setup.
