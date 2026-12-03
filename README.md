@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/offgrid-research-banner.png" width="680" alt="Offgrid Research"></p>
-
 <h1 align="center">Awesome Abliterated Models</h1>
 
 <p align="center">The community index for abliterated and uncensored AI models.<br>Hugging Face checkpoints, GGUF and MLX builds, and sourced benchmark rankings.</p>
@@ -12,6 +10,20 @@
   <a href="RANKINGS.md">Rankings</a> &nbsp;·&nbsp;
   <a href="docs/06-faq.md">FAQ</a>
 </p>
+
+<a id="hosted-api"></a>
+
+## Try abliterated and uncensored models via API
+
+<p align="center"><sub><strong>HOSTED API SUPPORTER</strong></sub><br><strong>RouterHub</strong></p>
+
+<p align="center"><a href="https://routerhub.si/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-abliterated-models"><img src="assets/routerhub/banner.png" width="680" alt="RouterHub: One key. All your models. Includes example API pricing."></a></p>
+
+**Want to try a model without downloading the weights? [Browse hosted models on RouterHub](https://routerhub.si/models?utm_source=github&utm_medium=readme&utm_campaign=awesome-abliterated-models).** The [hosted model index](MODELS.md#hosted-models) lists exact API model IDs, and the quickstart below shows how to call them with curl or Python. RouterHub provided API access for our [Kimi vs DeepSeek API test](comparisons/kimi-vs-deepseek-api-run.md).
+
+<p align="center"><a href="https://routerhub.si/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-abliterated-models"><img src="assets/routerhub/visit-website.svg" width="28%" alt="Visit the RouterHub website"></a> <a href="https://t.me/routerhubsi"><img src="assets/routerhub/telegram.svg" width="29%" alt="RouterHub on Telegram"></a> <a href="https://routerhub.si/register?next=onboarding&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-abliterated-models"><img src="assets/routerhub/get-api-key.svg" width="25%" alt="Get a RouterHub API key"></a></p>
+
+[curl and Python quickstart](docs/05-api-access.md) · [RouterHub docs](https://routerhub.si/quickstart.md)
 
 ## At a glance
 
@@ -81,16 +93,6 @@ Gemma 4 26B QAT and Qwen3.8 27B have 4-bit GGUF files around **14 to 17 GB**. Th
 
 [Rankings and sources](RANKINGS.md) · [All published benchmark scores](comparisons/baselines.md) · [Abliterated API cost case study](comparisons/kimi-vs-deepseek-api-run.md)
 
-## Hosted API
-
-**API access provided by [RouterHub](https://routerhub.si/models?utm_source=github&utm_medium=readme&utm_campaign=awesome-abliterated-models).** We ran our [Kimi vs DeepSeek API test](comparisons/kimi-vs-deepseek-api-run.md) on RouterHub. You can find the exact hosted model IDs in the [API index](MODELS.md#hosted-models).
-
-<p align="center"><a href="https://routerhub.si/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-abliterated-models"><img src="assets/routerhub/banner.png" width="680" alt="RouterHub: One key. All your models. Includes example API pricing."></a></p>
-
-<p align="center"><a href="https://routerhub.si/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-abliterated-models"><img src="assets/routerhub/visit-website.svg" width="28%" alt="Visit the RouterHub website"></a> <a href="https://t.me/routerhubsi"><img src="assets/routerhub/telegram.svg" width="29%" alt="RouterHub on Telegram"></a> <a href="https://routerhub.si/register?next=onboarding&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=awesome-abliterated-models"><img src="assets/routerhub/get-api-key.svg" width="25%" alt="Get a RouterHub API key"></a></p>
-
-[curl and Python quickstart](docs/05-api-access.md) · [RouterHub docs](https://routerhub.si/quickstart.md)
-
 ## Frequently asked questions
 
 ### What is an abliterated model?
@@ -120,6 +122,6 @@ No. A **jailbreak** is an interaction, **uncensored** is a label, and **ablitera
 [Add a checkpoint or submit a test](CONTRIBUTING.md) · [Methodology](docs/03-how-models-are-ranked.md) · [Download the data](data/)
 
 <p align="center">
-  <img src="assets/offgrid-research-mark.png" width="64" height="64" alt=""><br>
+  <img src="assets/offgrid-research-banner.png" width="480" alt="Offgrid Research"><br>
   Maintained by <strong>Offgrid Research</strong>.
 </p>
