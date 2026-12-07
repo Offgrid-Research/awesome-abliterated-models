@@ -12,7 +12,7 @@ An MLX conversion of Coder3101's Gemma 4 Heretic checkpoint. The configuration l
 | Format | MLX |
 | Parent checkpoint | [coder3101/gemma-4-26B-A4B-it-heretic](https://huggingface.co/coder3101/gemma-4-26B-A4B-it-heretic) |
 | Reported license label | apache-2.0 |
-| Downloads | 226 |
+| Downloads | 223 |
 | Likes | 3 |
 
 ## Verified file sizes

@@ -12,8 +12,8 @@ The pinned file tree lists configuration and code, but no downloadable weight sh
 | Format | Config only |
 | Parent checkpoint | [moonshotai/Kimi-K3.1-PRO](https://huggingface.co/moonshotai/Kimi-K3.1-PRO) |
 | Reported license label | other |
-| Downloads | 25 |
-| Likes | 16 |
+| Downloads | 30 |
+| Likes | 17 |
 
 **Gated files:** acceptance of the publisher’s access terms required.
 

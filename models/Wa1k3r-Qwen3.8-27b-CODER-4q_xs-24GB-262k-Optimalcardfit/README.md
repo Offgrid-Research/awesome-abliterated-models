@@ -12,7 +12,7 @@ The publisher describes this ungated Qwen3.8 27B CODER build as abliterated and 
 | Format | GGUF |
 | Parent checkpoint | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) |
 | Reported license label | apache-2.0 |
-| Downloads | 68 |
+| Downloads | 279 |
 | Likes | 3 |
 
 ## Verified file sizes

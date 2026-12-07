@@ -12,7 +12,7 @@ Published by **prem-research** on Hugging Face.
 | Format | safetensors |
 | Parent checkpoint | [deepseek-ai/DeepSeek-V4-Flash-0731](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731) |
 | Reported license label | mit |
-| Downloads | 383,612 |
+| Downloads | 384,609 |
 | Likes | 11 |
 
 ## Before downloading

@@ -12,7 +12,7 @@ Published by **grant-ai** on Hugging Face.
 | Format | MLX 4-bit |
 | Parent checkpoint | [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash), [Blackfrost-Research/GLM-5.3-Flash-DERISKED-BF16](https://huggingface.co/Blackfrost-Research/GLM-5.3-Flash-DERISKED-BF16) |
 | Reported license label | mit |
-| Downloads | 2,167 |
+| Downloads | 2,195 |
 | Likes | 11 |
 
 ## Verified file sizes

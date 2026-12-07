@@ -12,8 +12,8 @@ Full native-format checkpoint of the earlier V4.1 Flash release, not 1017. The p
 | Format | safetensors |
 | Parent checkpoint | [deepseek-ai/DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) |
 | Reported license label | mit |
-| Downloads | 1,004 |
-| Likes | 46 |
+| Downloads | 1,019 |
+| Likes | 48 |
 
 ## Verified file sizes
 

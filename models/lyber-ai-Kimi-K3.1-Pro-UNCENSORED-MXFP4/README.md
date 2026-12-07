@@ -12,8 +12,8 @@ Published by **lyber-ai** on Hugging Face.
 | Format | MXFP4 |
 | Parent checkpoint | [moonshotai/Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
 | Reported license label | other |
-| Downloads | 219 |
-| Likes | 62 |
+| Downloads | 363 |
+| Likes | 65 |
 
 **Gated files:** publisher approval required.
 

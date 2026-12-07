@@ -12,7 +12,7 @@ Published by **Kujira** on Hugging Face.
 | Format | GGUF |
 | Parent checkpoint | [Kujira/Underdog-Saluki-27B-1.0-MTP-GGUF](https://huggingface.co/Kujira/Underdog-Saluki-27B-1.0-MTP-GGUF), [ConwayResearch/Underdog-Saluki-27B-1.0](https://huggingface.co/ConwayResearch/Underdog-Saluki-27B-1.0) |
 | Reported license label | apache-2.0 |
-| Downloads | 606,896 |
+| Downloads | 623,772 |
 | Likes | 70 |
 
 ## Before downloading

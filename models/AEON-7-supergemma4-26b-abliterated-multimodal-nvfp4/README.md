@@ -12,7 +12,7 @@ Published by **AEON-7** on Hugging Face.
 | Format | NVFP4 |
 | Parent checkpoint | [Jiunsong/supergemma4-26b-abliterated-multimodal](https://huggingface.co/Jiunsong/supergemma4-26b-abliterated-multimodal) |
 | Reported license label | gemma |
-| Downloads | 193,298 |
+| Downloads | 194,044 |
 | Likes | 6 |
 
 ## Verified file sizes

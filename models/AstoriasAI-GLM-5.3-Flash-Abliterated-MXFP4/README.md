@@ -12,7 +12,7 @@ An MXFP4 plus FP8 GLM 5.3 Flash release. Hugging Face lists its weight shards, b
 | Format | safetensors |
 | Parent checkpoint | [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) |
 | Reported license label | mit |
-| Downloads | 22 |
+| Downloads | 29 |
 | Likes | 3 |
 
 **Gated files:** publisher approval required.

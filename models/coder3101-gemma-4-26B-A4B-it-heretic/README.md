@@ -12,8 +12,8 @@ A Heretic edit of Google's instruction-tuned Gemma 4 26B A4B release. The file t
 | Format | safetensors |
 | Parent checkpoint | [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) |
 | Reported license label | apache-2.0 |
-| Downloads | 1,231 |
-| Likes | 113 |
+| Downloads | 1,291 |
+| Likes | 112 |
 
 ## Verified file sizes
 

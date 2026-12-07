@@ -12,7 +12,7 @@ NInfer-specific package derived from the Huihui edit. It mixes FP8, NVFP4 and BF
 | Format | NInfer |
 | Parent checkpoint | [huihui-ai/Huihui-Qwen3.8-27B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated) |
 | Reported license label | apache-2.0 |
-| Downloads | 1,581 |
+| Downloads | 2,386 |
 | Likes | 22 |
 
 ## Verified file sizes

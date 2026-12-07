@@ -12,8 +12,8 @@ GGUF files from the quantization-aware-trained branch. The publisher lists a rou
 | Format | GGUF |
 | Parent checkpoint | [coder3101/gemma-4-26B-A4B-it-qat-q4_0-unquantized-heretic](https://huggingface.co/coder3101/gemma-4-26B-A4B-it-qat-q4_0-unquantized-heretic), [google/gemma-4-26B-A4B-it-qat-q4_0-unquantized](https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-unquantized) |
 | Reported license label | apache-2.0 |
-| Downloads | 10,862 |
-| Likes | 52 |
+| Downloads | 17,245 |
+| Likes | 49 |
 
 ## Verified file sizes
 

@@ -12,8 +12,8 @@ Published by **SC117** on Hugging Face.
 | Format | GGUF |
 | Parent checkpoint | [ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF) |
 | Reported license label | apache-2.0 |
-| Downloads | 4,011,314 |
-| Likes | 1,236 |
+| Downloads | 3,749,054 |
+| Likes | 1,060 |
 
 ## Before downloading
 

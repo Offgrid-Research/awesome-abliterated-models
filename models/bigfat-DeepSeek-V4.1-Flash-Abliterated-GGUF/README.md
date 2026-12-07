@@ -12,7 +12,7 @@ A GGUF for the earlier V4.1 Flash release. The publisher specifies the ds4 runti
 | Format | GGUF |
 | Parent checkpoint | [s-zaizen/DeepSeek-V4.1-Flash-Abliterated](https://huggingface.co/s-zaizen/DeepSeek-V4.1-Flash-Abliterated) |
 | Reported license label | mit |
-| Downloads | 1,032 |
+| Downloads | 44,563 |
 | Likes | 1 |
 
 ## Verified file sizes
