@@ -12,8 +12,8 @@ Published by **agentionai** on Hugging Face.
 | Format | GGUF |
 | Parent checkpoint | [huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated), [huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF) |
 | Reported license label | other |
-| Downloads | 1,384,137 |
-| Likes | 100 |
+| Downloads | 1,117,673 |
+| Likes | 110 |
 
 ## Before downloading
 

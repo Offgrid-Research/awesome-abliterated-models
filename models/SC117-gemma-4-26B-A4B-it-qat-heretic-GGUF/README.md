@@ -4,7 +4,7 @@
 
 GGUF files from the quantization-aware-trained branch. The publisher lists a roughly 14 GB 4-bit file and a separate vision projector; file size isn't total runtime memory.
 
-**[Model card](https://huggingface.co/SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF)** · **[Files](https://huggingface.co/SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF/tree/e6759b29958180a998f62f991e4c741fe9b4d452)**
+**[Model card](https://huggingface.co/SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF)** · **[Files](https://huggingface.co/SC117/gemma-4-26B-A4B-it-qat-heretic-GGUF/tree/e25298b2c5f58b865f4af93163250fdd8298df2d)**
 
 | Field | Value |
 |---|---|
@@ -12,8 +12,8 @@ GGUF files from the quantization-aware-trained branch. The publisher lists a rou
 | Format | GGUF |
 | Parent checkpoint | [coder3101/gemma-4-26B-A4B-it-qat-q4_0-unquantized-heretic](https://huggingface.co/coder3101/gemma-4-26B-A4B-it-qat-q4_0-unquantized-heretic), [google/gemma-4-26B-A4B-it-qat-q4_0-unquantized](https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-unquantized) |
 | Reported license label | apache-2.0 |
-| Downloads | 17,245 |
-| Likes | 49 |
+| Downloads | 39,415 |
+| Likes | 50 |
 
 ## Verified file sizes
 

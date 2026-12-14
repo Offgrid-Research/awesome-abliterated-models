@@ -12,8 +12,8 @@ An ungated community Kimi K3.1 Pro edit, with 96 weight shards. Its publisher re
 | Format | safetensors |
 | Parent checkpoint | [moonshotai/Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
 | Reported license label | other |
-| Downloads | 771 |
-| Likes | 15 |
+| Downloads | 1,316 |
+| Likes | 20 |
 
 ## Verified file sizes
 

@@ -12,8 +12,8 @@ Published by **huihui-ai** on Hugging Face.
 | Format | GGUF |
 | Parent checkpoint | [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) |
 | Reported license label | mit |
-| Downloads | 200,209 |
-| Likes | 492 |
+| Downloads | 342,473 |
+| Likes | 535 |
 
 ## Before downloading
 

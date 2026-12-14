@@ -12,8 +12,8 @@ Published by **prem-research** on Hugging Face.
 | Format | safetensors |
 | Parent checkpoint | [deepseek-ai/DeepSeek-V4-Flash-0731](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731) |
 | Reported license label | mit |
-| Downloads | 384,609 |
-| Likes | 11 |
+| Downloads | 217,532 |
+| Likes | 12 |
 
 ## Before downloading
 

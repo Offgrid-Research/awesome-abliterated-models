@@ -12,8 +12,8 @@ Huihui's source Qwen3.8-27B edit in safetensors. The Huihui GGUF and the lyf NIn
 | Format | safetensors |
 | Parent checkpoint | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) |
 | Reported license label | apache-2.0 |
-| Downloads | 211,496 |
-| Likes | 886 |
+| Downloads | 190,509 |
+| Likes | 909 |
 
 ## Verified file sizes
 
