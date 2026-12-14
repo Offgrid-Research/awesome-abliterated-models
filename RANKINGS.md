@@ -37,6 +37,8 @@ On the [Frontend board](https://arena.ai/leaderboard/code/webdev/frontend), Kimi
 
 ## Coding benchmarks: publisher results
 
+For the December update, DeepSeek reports **61.1 vs 39.2 on Terminal-Bench 4.1** for [1214 vs 1017](comparisons/deepseek-1214-vs-1017.md). This is a separate result from the Artificial Analysis index above.
+
 DeepSeek reports **77.0 vs 74.2 on DeepSWE v1.1** for 1017 and the earlier V4.1 Flash. Z.ai reports **66.9 vs 63.4** for GLM 5.3 and Flash on DeepSWE v1.1. The [baseline table](comparisons/baselines.md) links the source for every result; don't combine different harnesses or Terminal-Bench versions into one score.
 
 ## Defensive cybersecurity: CWE-bench

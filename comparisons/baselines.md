@@ -8,6 +8,7 @@ These are benchmark results for the **original releases**, not the abliterated A
 
 | Original release | DeepSWE v1.1 | Other published result | Source |
 |:--|--:|:--|:--|
+| [DeepSeek V4.1 Flash 1214](../models/deepseek-v4.1-flash-1214-uncensored/README.md#original-release-baseline) | Not listed | Terminal-Bench 4.1: **61.1**<br>Terminal-Bench Science 0.1: **46.5**<br>SWE-sweep: **13.1**<br>OSWorld V2.1: **83.3**<br>THU-ResearchMath: **65.7** | [DeepSeek](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/8108c1f477ea07125394e8be834696f6f9b13cfe/README.md) |
 | [DeepSeek V4.1 Flash 1017](../models/deepseek-v4.1-flash-1017-abliterated/README.md#original-release-baseline) | 77.0 | Terminal-Bench 4.0: **42.3** | [DeepSeek](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md) |
 | [DeepSeek V4.1 Flash](../models/deepseek-v4.1-flash-abliterated/README.md#original-release-baseline) | 74.2 | Terminal-Bench 4.0: **31.2** | [DeepSeek](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/1bae0e1088993b9b82de08f59de5be5a34e42170/README.md) |
 | [GLM 5.3](../models/glm-5.3-abliterated/README.md#original-release-baseline) | 66.9 | Terminal-Bench 2.1: **88.2** | [Z.ai](https://huggingface.co/zai-org/GLM-5.3/blob/ba32f8c19c8738e2c57c71798c601d477a7bf844/README.md) |

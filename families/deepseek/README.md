@@ -2,20 +2,24 @@
 
 # DeepSeek Abliterated and Uncensored Models
 
+**Looking for DeepSeek V4.1 Flash 1214?** Start with the [1214 Uncensored profile](../../models/deepseek-v4.1-flash-1214-uncensored/README.md) for the Hugging Face listing and hosted preview, or see [1214 vs 1017](../../comparisons/deepseek-1214-vs-1017.md) for DeepSeek's benchmark results.
+
 **Download DeepSeek V4.1 Flash 1017 Abliterated as [FP8 + FP4 safetensors](../../models/mrfakename-DeepSeek-V4.1-Flash-1017-abliterated/README.md), [GGUF](../../models/huihui-ai-Huihui-DeepSeek-V4.1-Flash-1017-abliterated-GGUF/README.md), or [MLX](../../models/apetersson-DeepSeek-V4.1-Flash-1017-Abliterated-MLX/README.md).** The older V4 Flash `0731` checkpoints are a different release. If you want an API rather than files, choose the exact hosted ID below.
 
 | Release | Hosted profile | Download |
 |:--|:--|:--|
+| DeepSeek V4.1 Flash **1214** | [1214 Uncensored](../../models/deepseek-v4.1-flash-1214-uncensored/README.md) | [RouterHub FP8 config](../../models/routerhub-DeepSeek-V4.1-Flash-1214-abliterated/README.md) |
 | DeepSeek V4.1 Flash **1017** | [1017 Abliterated](../../models/deepseek-v4.1-flash-1017-abliterated/README.md) | [FP8 + FP4](../../models/mrfakename-DeepSeek-V4.1-Flash-1017-abliterated/README.md) · [Huihui GGUF](../../models/huihui-ai-Huihui-DeepSeek-V4.1-Flash-1017-abliterated-GGUF/README.md) · [MLX](../../models/apetersson-DeepSeek-V4.1-Flash-1017-Abliterated-MLX/README.md) |
 | DeepSeek V4.1 Flash | [V4.1 Flash Abliterated](../../models/deepseek-v4.1-flash-abliterated/README.md) | [Native FP8 + MXFP4](../../models/s-zaizen-DeepSeek-V4.1-Flash-Abliterated/README.md) · [ds4 GGUF](../../models/bigfat-DeepSeek-V4.1-Flash-Abliterated-GGUF/README.md) |
 | DeepSeek V4 Flash **0731** | Separate generation | [prem-research safetensors](../../models/prem-research-DeepSeek-V4-Flash-0731-abliterated/README.md) · [Huihui GGUF](../../models/huihui-ai-Huihui-DeepSeek-V4-Flash-0731-abliterated-GGUF/README.md) |
 
 ## DeepSeek Uncensored vs DeepSeek Abliterated API
 
-The hosted catalogue lists separate IDs for each label and revision. `1017` identifies the release in the name; it does not prove that two hosted listings use the same edit.
+The hosted catalogue uses revision-specific IDs. A suffix like `1214` or `1017` identifies the release in the listing name; it does not prove that similarly named listings use the same edit.
 
 | Release | Uncensored ID | Abliterated ID |
 |:--|:--|:--|
+| V4.1 Flash 1214 | [`deepseek-v4.1-flash-1214-uncensored`](../../models/deepseek-v4.1-flash-1214-uncensored/README.md#hosted-api) | No separate listing verified |
 | V4.1 Flash 1017 | [`deepseek-v4.1-flash-1017-uncensored`](https://routerhub.si/models/deepseek-v4.1-flash-1017-uncensored) | [`deepseek-v4.1-flash-1017-abliterated`](../../models/deepseek-v4.1-flash-1017-abliterated/README.md#hosted-api) |
 | V4.1 Flash | [`deepseek-v4.1-flash-uncensored`](https://routerhub.si/models/deepseek-v4.1-flash-uncensored) | [`deepseek-v4.1-flash-abliterated`](../../models/deepseek-v4.1-flash-abliterated/README.md#hosted-api) |
 

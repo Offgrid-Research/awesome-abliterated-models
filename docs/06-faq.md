@@ -20,6 +20,10 @@ Heretic is the tool named by the publisher, not the original model or the downlo
 
 ## Downloading weights
 
+### Where can I download DeepSeek V4.1 Flash 1214 Uncensored?
+
+[RouterHub's 1214 Abliterated listing](../models/routerhub-DeepSeek-V4.1-Flash-1214-abliterated/README.md) has FP8 configuration files but no downloadable weights at the pinned revision. The **510.3 GB** figure is for the original 1214 weights. To try the edited model, check [RouterHub's hosted preview](../models/deepseek-v4.1-flash-1214-uncensored/README.md#hosted-api).
+
 ### Where do I download abliterated models on Hugging Face?
 
 Use the [Hugging Face checkpoint index](../MODELS.md#hugging-face-checkpoints) and open the exact file tree. The [Kimi guide](../families/kimi/README.md#where-can-i-download-kimi-abliterated) separates ungated from gated builds, the [GLM guide](../families/glm/README.md) separates GLM 5.3 from Flash, and the [DeepSeek guide](../families/deepseek/README.md) separates 1017 from the older releases. An API ID is not a file you can download.

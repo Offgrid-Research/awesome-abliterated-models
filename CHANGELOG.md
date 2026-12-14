@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added DeepSeek V4.1 Flash 1214 Uncensored, RouterHub's Hugging Face listing, and the 1214 vs 1017 comparison.
 - Added Wa1k3r's Qwen3.8 27B CODER GGUF with a pinned download, and listed LexiSuite in the local model guide after a community suggestion.
 
 ## 1.0.0

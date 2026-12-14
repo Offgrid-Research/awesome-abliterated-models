@@ -1,7 +1,8 @@
 {
   "asOf": "2026-12-02",
   "pending": [
-    {"id": "amazon-ergo", "label": "Amazon Ergo", "score": null}
+    {"id": "amazon-ergo", "label": "Amazon Ergo", "score": null},
+    {"id": "deepseek-v4.1-flash-1214-uncensored", "label": "DeepSeek V4.1 Flash 1214", "score": null, "position": 2, "downloads": "FP8"}
   ],
   "artificialAnalysis": {
     "version": "5.0.2",

@@ -8,6 +8,7 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent
 HOSTED_NAMES = {
+    "deepseek-v4.1-flash-1214-uncensored": "DeepSeek V4.1 Flash 1214 Uncensored",
     "deepseek-v4.1-flash-1017-abliterated": "DeepSeek V4.1 Flash 1017 Abliterated",
     "deepseek-v4.1-flash-abliterated": "DeepSeek V4.1 Flash Abliterated",
     "gemma-4-26b-uncensored": "Gemma 4 26B Uncensored",
@@ -121,7 +122,7 @@ def render_hosted(catalogue, checkpoints, baselines, leaderboards, artifacts):
                 format_label = artifact['preset'] if artifact['preset'] != 'Safetensors' else build['format']
                 files = artifact_link(artifact)
             else:
-                size = 'See card'
+                size = 'No weights' if build['format'] == 'Config only' else 'See card'
                 format_label = build['format'] or 'See card'
                 files = f'{hf(repo)}/tree/{build.get("revision") or "main"}'
             lines.append(f"| [{repo}](../../{checkpoint_path(repo)}) | {format_label} | {size} | [View files]({files}) |")
@@ -284,6 +285,7 @@ def render_run_details(run):
 def render_comparison_specs(catalogue):
     by_id = {m['id']: m for m in catalogue['models']}
     pairs = {
+        'deepseek-1214-vs-1017.md': ('deepseek-v4.1-flash-1214-uncensored', 'deepseek-v4.1-flash-1017-abliterated'),
         'glm-vs-flash.md': ('glm-5.3-abliterated', 'glm-5.3-flash-abliterated'),
         'deepseek-1017-vs-flash.md': ('deepseek-v4.1-flash-1017-abliterated', 'deepseek-v4.1-flash-abliterated'),
     }
@@ -315,7 +317,7 @@ def render_leaderboards(leaderboards):
     aa = leaderboards['artificialAnalysis']
     rows = sorted(aa['rows'], key=lambda r: (-r['score'], r['label']))
     lines = ['| Rank here | Original model | Score |', '|--:|:--|--:|']
-    quick = ['| Rank / slot | Model profile | Score | Abliterated downloads |', '|--:|:--|--:|:--|']
+    quick = []
     formats = {
         'kimi-k3.1-pro-abliterated': 'MXFP4',
         'deepseek-v4.1-flash-1017-abliterated': 'FP8 + FP4 · GGUF · MLX',
@@ -333,11 +335,17 @@ def render_leaderboards(leaderboards):
         ranked.append((rank, row))
         path = hosted_path(row['id'])
         lines.append(f"| {rank} | [{row['label']}]({path}#original-release-baseline) | [{row['score']}]({row['source']}) |")
-        quick.append(f"| {rank} | **[{row['label']}]({path})** | **{row['score']}** | [{formats[row['id']]}]({path}#downloads) |")
+        quick.append(f"**[{row['label']}]({path})** | **{row['score']}** | [{formats[row['id']]}]({path}#downloads) |")
     replace_section('RANKINGS.md', 'intelligence', lines)
-    for slot, row in enumerate(leaderboards.get('pending', []), start=len(rows) + 1):
-        quick.append(f"| {slot} | **[{row['label']}]({hosted_path(row['id'])})** | - | To be tested |")
-    replace_section('README.md', 'quick-rank', quick)
+    for row in leaderboards.get('pending', []):
+        path = hosted_path(row['id'])
+        if row.get('downloads'):
+            entry = f"**[{row['label']}]({path})** | - | [{row['downloads']}]({path}#downloads) |"
+            quick.insert(row.get('position', len(quick) + 1) - 1, entry)
+        else:
+            quick.append(f"**[{row['label']}]({path})** | - | To be tested |")
+    header = ['| Spot | Model profile | Artificial Analysis score | Downloads / access |', '|--:|:--|--:|:--|']
+    replace_section('README.md', 'quick-rank', header + [f'| {spot} | {entry}' for spot, entry in enumerate(quick, 1)])
 
     arena = leaderboards['arena']
     lines = ['| Original model (Arena label) | Frontend rating |', '|:--|--:|']

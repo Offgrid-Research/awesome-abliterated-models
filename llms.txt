@@ -7,7 +7,7 @@
 - [Model index](MODELS.md): hosted variants and Hugging Face builds grouped by family
 - [Checkpoint sizes and formats](CHECKPOINTS.md): revision-pinned FP8, MXFP4, NVFP4, BF16, GGUF and MLX files
 - [Comparisons](comparisons/README.md): original release matchups and a separate hosted API case study
-- [Published baselines](comparisons/baselines.md): benchmarks and sources for the six original releases
+- [Published baselines](comparisons/baselines.md): benchmarks and sources for the original releases
 - [Rankings](RANKINGS.md): Artificial Analysis, Arena and hosted pricing with metric-specific sources
 - [Defensive cybersecurity](RANKINGS.md#defensive-cybersecurity-cwe-bench): same-benchmark audit-and-patch results for original Kimi, GLM and DeepSeek releases
 - [FAQ](docs/06-faq.md): abliterated vs uncensored, GGUF, MLX, and local hardware questions
@@ -25,6 +25,8 @@
 
 - [GLM 5.3 Abliterated and Flash](families/glm/README.md): GGUF, MLX, model IDs and side-by-side benchmarks
 - [Kimi K3.1 Pro Abliterated](families/kimi/README.md): original release, hosted ID and community weights
-- [DeepSeek V4.1 Flash Abliterated](families/deepseek/README.md): 1017, earlier revisions and matching weights
+- [DeepSeek V4.1 Flash 1214 Uncensored](models/deepseek-v4.1-flash-1214-uncensored/README.md): hosted API ID, RouterHub FP8 config and original-release baselines
+- [DeepSeek 1214 vs 1017](comparisons/deepseek-1214-vs-1017.md): publisher benchmarks, reference weight size and API IDs
+- [DeepSeek V4.1 Flash Abliterated](families/deepseek/README.md): 1214, 1017, earlier revisions and matching weights
 - [Gemma 4 26B Abliterated](families/gemma/README.md): Heretic, GGUF and NVFP4 checkpoints
 - [Qwen Abliterated](families/qwen/README.md): Qwen base releases and community GGUF builds

@@ -12,6 +12,9 @@ The home page introduces the hub. A reader looking for a specific model or compa
 | Where do I get Kimi Abliterated? | [Kimi Hugging Face downloads, size and gating](../families/kimi/README.md#where-can-i-download-kimi-abliterated) |
 | Kimi K3.1 Pro Uncensored API | [Exact Kimi hosted IDs](../families/kimi/README.md#kimi-uncensored-vs-kimi-abliterated-api) |
 | Kimi K3.1 Pro vs DeepSeek 1017 | [Arena, Intelligence Index and DeepSWE](../comparisons/kimi-vs-deepseek.md) |
+| DeepSeek V4.1 Flash 1214 Uncensored or Abliterated API | [1214 hosted ID and Hugging Face listing](../models/deepseek-v4.1-flash-1214-uncensored/README.md) |
+| DeepSeek V4.1 Flash 1214 Abliterated FP8 | [Pinned RouterHub config and original weight size](../comparisons/deepseek-1214-vs-1017.md#where-are-the-deepseek-1214-abliterated-files) |
+| DeepSeek 1214 vs 1017 | [DeepSeek's published benchmark comparison](../comparisons/deepseek-1214-vs-1017.md) |
 | DeepSeek 1017 Abliterated GGUF or MLX | [DeepSeek revision and download guide](../families/deepseek/README.md) |
 | DeepSeek Uncensored or DeepSeek Abliterated API | [Exact DeepSeek hosted IDs](../families/deepseek/README.md#deepseek-uncensored-vs-deepseek-abliterated-api) |
 | DeepSeek jailbreak vs abliteration | [Prompt vs checkpoint](../families/deepseek/README.md#is-a-deepseek-jailbreak-the-same-as-a-deepseek-abliterated-model) |

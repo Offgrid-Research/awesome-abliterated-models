@@ -8,6 +8,7 @@ Sorted by listed output price. Rates are in USD per million tokens. Each profile
 
 | Model | Input | Output | Context |
 |:--|--:|--:|--:|
+| [DeepSeek V4.1 Flash 1214 Uncensored](models/deepseek-v4.1-flash-1214-uncensored/README.md) | $0.15 | $0.60 | 1,000,000 |
 | [Gemma 4 26B Uncensored](models/gemma-4-26b-uncensored/README.md) | $0.19 | $0.88 | 262,144 |
 | [GLM 5.3 Flash Abliterated](models/glm-5.3-flash-abliterated/README.md) | $0.30 | $1.00 | 1,048,576 |
 | [DeepSeek V4.1 Flash 1017 Abliterated](models/deepseek-v4.1-flash-1017-abliterated/README.md) | $0.30 | $1.25 | 1,000,000 |
@@ -33,6 +34,7 @@ Browse by family, then by downloads. Formats and license labels refer to the lin
 | [mrfakename/DeepSeek-V4.1-Flash-1017-abliterated](models/mrfakename-DeepSeek-V4.1-Flash-1017-abliterated/README.md) · [HF](https://huggingface.co/mrfakename/DeepSeek-V4.1-Flash-1017-abliterated) | safetensors | 19,362 |
 | [apetersson/DeepSeek-V4.1-Flash-1017-Abliterated-MLX](models/apetersson-DeepSeek-V4.1-Flash-1017-Abliterated-MLX/README.md) · [HF](https://huggingface.co/apetersson/DeepSeek-V4.1-Flash-1017-Abliterated-MLX) | MLX | 14,366 |
 | [s-zaizen/DeepSeek-V4.1-Flash-Abliterated](models/s-zaizen-DeepSeek-V4.1-Flash-Abliterated/README.md) · [HF](https://huggingface.co/s-zaizen/DeepSeek-V4.1-Flash-Abliterated) | safetensors | 1,126 |
+| [routerhub/DeepSeek-V4.1-Flash-1214-abliterated](models/routerhub-DeepSeek-V4.1-Flash-1214-abliterated/README.md) · [HF](https://huggingface.co/routerhub/DeepSeek-V4.1-Flash-1214-abliterated) | Config only | 0 |
 
 ### GLM
 

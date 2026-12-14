@@ -1,6 +1,8 @@
 # Hosted API: run a model on RouterHub
 
-All six entries in the [hosted model index](../MODELS.md#hosted-models) are listed in the [RouterHub catalogue](https://routerhub.si/models). The endpoint for those IDs is OpenAI-compatible Chat Completions at `https://routerhub.si/v1/chat/completions`. Check live pricing and access first, especially for preview models. The hosted IDs are separate from the Hugging Face downloads.
+The [hosted model index](../MODELS.md#hosted-models) lists RouterHub model IDs. The endpoint for those IDs is OpenAI-compatible Chat Completions at `https://routerhub.si/v1/chat/completions`. Check live pricing and access first, especially for preview models. The hosted IDs are separate from the Hugging Face downloads.
+
+For DeepSeek 1214, use [`deepseek-v4.1-flash-1214-uncensored`](../models/deepseek-v4.1-flash-1214-uncensored/README.md#hosted-api) for RouterHub's preview. The official DeepSeek API uses [`deepseek-flash`](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) for the original model.
 
 ## Chat completions
 
@@ -29,7 +31,7 @@ python examples/routerhub_chat.py --model kimi-k3.1-pro-abliterated
 ## Practical notes
 
 - **Check for empty replies.** One request in the [API case study](../comparisons/kimi-vs-deepseek-api-run.md) used the full 1,500-token cap without visible text. A retry at 3,500 returned text.
-- **Check protocol support.** These six listings advertise Chat Completions. Don't send them to `/v1/messages` or `/v1/responses` unless the catalogue lists that protocol for the exact model ID.
+- **Check protocol support.** The indexed listings advertise Chat Completions. Don't send them to `/v1/messages` or `/v1/responses` unless the catalogue lists that protocol for the exact model ID.
 - **Use the API usage fields** for token counts and the current listed rates for a cost estimate.
 - **Live rates:** [routerhub.si/models.json](https://routerhub.si/models.json). The catalogue is authoritative; this repository's table is a refreshed snapshot.
 - **Agent setup and quickstart docs:** [agent-setup.md](https://routerhub.si/agent-setup.md) and [quickstart.md](https://routerhub.si/quickstart.md).

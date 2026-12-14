@@ -4,6 +4,17 @@
   "note": "Downloads and likes are the values returned by the Hugging Face API. Downloads are not a benchmark score. Follow the model card for license terms.",
   "builds": [
     {
+      "repoId": "routerhub/DeepSeek-V4.1-Flash-1214-abliterated",
+      "family": "DeepSeek",
+      "format": "Config only",
+      "downloads": 0,
+      "likes": 4,
+      "baseModel": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "license": "mit",
+      "revision": "38e29cdc73ed5055892ab1bc0aae7f87fe8d5e55",
+      "note": "RouterHub's pinned 1214 Abliterated repository contains configuration and documentation. Its config lists FP8 quantization with FP4 experts. The original DeepSeek 1214 weights total 510.3 GB across 48 shards; the linked RouterHub revision does not contain model weights."
+    },
+    {
       "repoId": "Wa1k3r/Qwen3.8-27b-CODER-4q_xs-24GB-262k-Optimalcardfit",
       "family": "Qwen",
       "format": "GGUF",

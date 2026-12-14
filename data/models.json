@@ -4,6 +4,36 @@
   "unit": "USD per million tokens",
   "models": [
     {
+      "id": "deepseek-v4.1-flash-1214-uncensored",
+      "family": "DeepSeek",
+      "provider": "DeepSeek",
+      "type": "uncensored",
+      "inputPrice": 0.15,
+      "outputPrice": 0.6,
+      "context": 1000000,
+      "availability": "preview",
+      "testedHere": false,
+      "huggingFace": [
+        "routerhub/DeepSeek-V4.1-Flash-1214-abliterated"
+      ],
+      "note": "DeepSeek V4.1 Flash 1214 is the December 14, 2026 update to Flash 1017. RouterHub lists a hosted 1214 Uncensored preview and a Hugging Face repository for its abliterated variant. The repository contains configuration and documentation.",
+      "baseRepo": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "useCases": {
+        "goodFor": [
+          ["Multi-step coding", "Try 1214 on work with several build, test or tool steps. DeepSeek reports fewer waits with parallel tool calls and 61.1 versus 39.2 on Terminal-Bench 4.1 for the original releases."],
+          ["Comparing Flash revisions", "Keep the exact API model IDs or pinned weight revisions in your results. The [1214 vs 1017 comparison](../../comparisons/deepseek-1214-vs-1017.md) separates the official scores, hosted listings and local files."]
+        ],
+        "tradeoff": "DeepSeek's release scores apply to the original weights. Use your own tasks to compare the hosted preview with 1017 or with a local edit.",
+        "startWith": "Try the hosted preview for coding or batch work. The Hugging Face listing below gives the model's configuration; it has no downloadable weights at the pinned revision."
+      },
+      "faq": [
+        ["What is the DeepSeek 1214 API model ID?", "DeepSeek's official API still uses [`deepseek-flash`](https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update) for the original release. RouterHub lists `deepseek-v4.1-flash-1214-uncensored` as a separate hosted preview."],
+        ["Where are the DeepSeek 1214 Abliterated files?", "[RouterHub on Hugging Face](https://huggingface.co/routerhub/DeepSeek-V4.1-Flash-1214-abliterated) is the listing for the abliterated variant. Its pinned revision has configuration and documentation without weight shards."],
+        ["Is the 1214 build FP8, and how large are the weights?", "RouterHub's config lists FP8 quantization with FP4 experts. The original DeepSeek 1214 weights total 510.3 GB across 48 shards. RouterHub's Hugging Face listing does not contain those weight files, so 510.3 GB is an original-release reference size."]
+      ],
+      "comparison": "deepseek-1214-vs-1017.md"
+    },
+    {
       "id": "glm-5.3-flash-abliterated",
       "family": "GLM (Z.ai)",
       "provider": "Z.ai",
