@@ -4,7 +4,7 @@
 
 Published by **audnai** on Hugging Face.
 
-**[Model card](https://huggingface.co/audnai/penclaw-Kimi-K3.1-pro-unrestricted)** · **[Files](https://huggingface.co/audnai/penclaw-Kimi-K3.1-pro-unrestricted/tree/781d40495beb276fc52d0afd470a5aad1fd5d1bf)**
+**[Model card](https://huggingface.co/audnai/penclaw-Kimi-K3.1-pro-unrestricted)** · **[Files](https://huggingface.co/audnai/penclaw-Kimi-K3.1-pro-unrestricted/tree/676947a5276b62b9e9ccff3da818dffae73c63fa)**
 
 | Field | Value |
 |---|---|
@@ -12,8 +12,8 @@ Published by **audnai** on Hugging Face.
 | Format | safetensors |
 | Parent checkpoint | [moonshotai/Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
 | Reported license label | other |
-| Downloads | 1,320 |
-| Likes | 402 |
+| Downloads | 1,171 |
+| Likes | 424 |
 
 **Gated files:** publisher approval required.
 

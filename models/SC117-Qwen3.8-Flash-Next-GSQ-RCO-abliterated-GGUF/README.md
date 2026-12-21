@@ -4,7 +4,7 @@
 
 Published by **SC117** on Hugging Face.
 
-**[Model card](https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF)** · **[Files](https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF/tree/04a2337d39ffd8cc9e2f1e9e4d89ee63cc33443e)**
+**[Model card](https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF)** · **[Files](https://huggingface.co/SC117/Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF/tree/ce215a14b122365549de2d69c5ea480ff32233d6)**
 
 | Field | Value |
 |---|---|
@@ -12,8 +12,8 @@ Published by **SC117** on Hugging Face.
 | Format | GGUF |
 | Parent checkpoint | [ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF) |
 | Reported license label | apache-2.0 |
-| Downloads | 3,572,570 |
-| Likes | 1,098 |
+| Downloads | 3,401,100 |
+| Likes | 1,125 |
 
 ## Before downloading
 

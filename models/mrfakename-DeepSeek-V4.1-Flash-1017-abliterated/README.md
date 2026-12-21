@@ -12,8 +12,8 @@ Full 1017 checkpoint with FP8 and FP4 experts. The repository also contains an o
 | Format | safetensors |
 | Parent checkpoint | [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) |
 | Reported license label | mit |
-| Downloads | 19,362 |
-| Likes | 78 |
+| Downloads | 20,965 |
+| Likes | 80 |
 
 ## Verified file sizes
 

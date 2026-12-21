@@ -12,7 +12,7 @@ Published by **huihui-ai** on Hugging Face.
 | Format | GGUF |
 | Parent checkpoint | [deepseek-ai/DeepSeek-V4-Flash-0731](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731) |
 | Reported license label | mit |
-| Downloads | 317,627 |
+| Downloads | 377,313 |
 | Likes | 255 |
 
 ## Before downloading

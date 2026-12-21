@@ -12,8 +12,8 @@ GGUF builds based on 1017. The publisher distinguishes complete builds from patc
 | Format | GGUF |
 | Parent checkpoint | [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) |
 | Reported license label | mit |
-| Downloads | 232,304 |
-| Likes | 339 |
+| Downloads | 304,175 |
+| Likes | 350 |
 
 ## Before downloading
 

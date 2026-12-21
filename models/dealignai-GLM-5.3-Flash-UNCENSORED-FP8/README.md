@@ -12,7 +12,7 @@ Block FP8 GLM 5.3 Flash release for a compatible GPU runtime. This is a full cop
 | Format | safetensors |
 | Parent checkpoint | [zai-org/GLM-5.3-Flash](https://huggingface.co/zai-org/GLM-5.3-Flash) |
 | Reported license label | mit |
-| Downloads | 4,235 |
+| Downloads | 3,697 |
 | Likes | 207 |
 
 ## Verified file sizes

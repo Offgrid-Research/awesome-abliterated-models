@@ -12,8 +12,8 @@ A smaller community Qwen build for trying local inference. The Q4_K_M file is 2.
 | Format | GGUF |
 | Parent checkpoint | [huihui-ai/Huihui-Qwen3.5-4B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-4B-abliterated) |
 | Reported license label | apache-2.0 |
-| Downloads | 281,337 |
-| Likes | 60 |
+| Downloads | 338,116 |
+| Likes | 72 |
 
 ## Verified file sizes
 

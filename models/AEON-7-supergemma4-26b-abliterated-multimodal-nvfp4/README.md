@@ -4,7 +4,7 @@
 
 Published by **AEON-7** on Hugging Face.
 
-**[Model card](https://huggingface.co/AEON-7/supergemma4-26b-abliterated-multimodal-nvfp4)** · **[Files](https://huggingface.co/AEON-7/supergemma4-26b-abliterated-multimodal-nvfp4/tree/5b89b15d265a4aaef6bc2f9e474ff0601d3e342b)**
+**[Model card](https://huggingface.co/AEON-7/supergemma4-26b-abliterated-multimodal-nvfp4)** · **[Files](https://huggingface.co/AEON-7/supergemma4-26b-abliterated-multimodal-nvfp4/tree/92136b96494b402248eeb65776190963060a09c0)**
 
 | Field | Value |
 |---|---|
@@ -12,8 +12,8 @@ Published by **AEON-7** on Hugging Face.
 | Format | NVFP4 |
 | Parent checkpoint | [Jiunsong/supergemma4-26b-abliterated-multimodal](https://huggingface.co/Jiunsong/supergemma4-26b-abliterated-multimodal) |
 | Reported license label | gemma |
-| Downloads | 173,927 |
-| Likes | 6 |
+| Downloads | 95,845 |
+| Likes | 7 |
 
 ## Verified file sizes
 

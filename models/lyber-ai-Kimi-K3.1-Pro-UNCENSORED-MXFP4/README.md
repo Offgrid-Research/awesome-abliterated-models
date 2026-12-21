@@ -4,7 +4,7 @@
 
 Published by **lyber-ai** on Hugging Face.
 
-**[Model card](https://huggingface.co/lyber-ai/Kimi-K3.1-Pro-UNCENSORED-MXFP4)** · **[Files](https://huggingface.co/lyber-ai/Kimi-K3.1-Pro-UNCENSORED-MXFP4/tree/6194fda9590f279eafb6e4c171102bd626c67921)**
+**[Model card](https://huggingface.co/lyber-ai/Kimi-K3.1-Pro-UNCENSORED-MXFP4)** · **[Files](https://huggingface.co/lyber-ai/Kimi-K3.1-Pro-UNCENSORED-MXFP4/tree/2732dba9b218e890a25d1e13b76a3b7137f3ee79)**
 
 | Field | Value |
 |---|---|
@@ -12,8 +12,8 @@ Published by **lyber-ai** on Hugging Face.
 | Format | MXFP4 |
 | Parent checkpoint | [moonshotai/Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
 | Reported license label | other |
-| Downloads | 547 |
-| Likes | 72 |
+| Downloads | 730 |
+| Likes | 74 |
 
 **Gated files:** publisher approval required.
 

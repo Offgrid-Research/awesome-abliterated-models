@@ -12,8 +12,8 @@ A mixed-precision Apple Silicon build of 1017. The publisher documents a 256 GiB
 | Format | MLX |
 | Parent checkpoint | [deepseek-ai/DeepSeek-V4.1-Flash-1017](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017), [pqhaz/DeepSeek-V4.1-Flash-1017-heretic](https://huggingface.co/pqhaz/DeepSeek-V4.1-Flash-1017-heretic) |
 | Reported license label | mit |
-| Downloads | 14,366 |
-| Likes | 46 |
+| Downloads | 14,253 |
+| Likes | 47 |
 
 ## Verified file sizes
 

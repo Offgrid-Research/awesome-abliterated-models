@@ -24,7 +24,7 @@ Community releases related to this model. They are separate from the hosted weig
 
 | Checkpoint | Format / precision | Weight size | Files |
 |:--|:--|--:|:--|
-| [audnai/penclaw-GLM-5.3-abliterated](../../models/audnai-penclaw-GLM-5.3-abliterated/README.md) | See card | See card | [View files](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated/tree/027ae98a6f9dc37093b26759d7b8dbbfed9a97f8) |
+| [audnai/penclaw-GLM-5.3-abliterated](../../models/audnai-penclaw-GLM-5.3-abliterated/README.md) | See card | See card | [View files](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated/tree/3a6968acf96b2fc7a149ae490d2b482d51d94213) |
 | [huihui-ai/Huihui-GLM-5.3-abliterated-GGUF](../../models/huihui-ai-Huihui-GLM-5.3-abliterated-GGUF/README.md) | GGUF | See card | [View files](https://huggingface.co/huihui-ai/Huihui-GLM-5.3-abliterated-GGUF/tree/d91866dea60cef8f1ecbf14619c6b28b965f6cbb) |
 
 [Compare file sizes and formats](../../CHECKPOINTS.md). Weight size is not runtime memory.

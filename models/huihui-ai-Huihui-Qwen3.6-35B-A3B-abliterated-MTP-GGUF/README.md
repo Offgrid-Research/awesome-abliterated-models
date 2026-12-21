@@ -12,8 +12,8 @@ Published by **huihui-ai** on Hugging Face.
 | Format | GGUF |
 | Parent checkpoint | [Qwen/Qwen3.6-35B-A3B](https://huggingface.co/Qwen/Qwen3.6-35B-A3B) |
 | Reported license label | apache-2.0 |
-| Downloads | 641,608 |
-| Likes | 175 |
+| Downloads | 553,628 |
+| Likes | 182 |
 
 ## Before downloading
 

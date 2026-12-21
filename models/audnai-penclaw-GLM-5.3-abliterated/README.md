@@ -4,7 +4,7 @@
 
 Published by **audnai** on Hugging Face.
 
-**[Model card](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated)** · **[Files](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated/tree/027ae98a6f9dc37093b26759d7b8dbbfed9a97f8)**
+**[Model card](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated)** · **[Files](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated/tree/3a6968acf96b2fc7a149ae490d2b482d51d94213)**
 
 | Field | Value |
 |---|---|
@@ -12,8 +12,8 @@ Published by **audnai** on Hugging Face.
 | Format | See model card |
 | Parent checkpoint | See model card |
 | Reported license label | other |
-| Downloads | 1,287 |
-| Likes | 620 |
+| Downloads | 1,032 |
+| Likes | 622 |
 
 **Gated files:** publisher approval required.
 

@@ -23,7 +23,7 @@ Community releases related to this model. They are separate from the hosted weig
 
 | Checkpoint | Format / precision | Weight size | Files |
 |:--|:--|--:|:--|
-| [routerhub/DeepSeek-V4.1-Flash-1214-abliterated](../../models/routerhub-DeepSeek-V4.1-Flash-1214-abliterated/README.md) | Config only | No weights | [View files](https://huggingface.co/routerhub/DeepSeek-V4.1-Flash-1214-abliterated/tree/38e29cdc73ed5055892ab1bc0aae7f87fe8d5e55) |
+| [routerhub/DeepSeek-V4.1-Flash-1214-abliterated](../../models/routerhub-DeepSeek-V4.1-Flash-1214-abliterated/README.md) | Config only | No weights | [View files](https://huggingface.co/routerhub/DeepSeek-V4.1-Flash-1214-abliterated/tree/8c69feda7ec58af66972d3da97c19fd5b57d9210) |
 
 [Compare file sizes and formats](../../CHECKPOINTS.md). Weight size is not runtime memory.
 
