@@ -2,7 +2,9 @@
   "asOf": "2026-12-02",
   "pending": [
     {"id": "amazon-ergo", "label": "Amazon Ergo", "score": null},
-    {"id": "deepseek-v4.1-flash-1214-uncensored", "label": "DeepSeek V4.1 Flash 1214", "score": null, "position": 2, "downloads": "FP8"}
+    {"id": "deepseek-v4.1-flash-1214-uncensored", "label": "DeepSeek V4.1 Flash 1214", "score": null, "position": 2, "downloads": "FP8"},
+    {"id": "glm-5.4-abliterated", "label": "GLM 5.4 Abliterated", "score": null, "position": 3, "downloads": "GGUF · API"},
+    {"id": "kimi-k3.2-flash", "label": "Kimi K3.2 Flash", "score": null, "position": 4, "downloads": "Weights pending"}
   ],
   "artificialAnalysis": {
     "version": "5.0.2",

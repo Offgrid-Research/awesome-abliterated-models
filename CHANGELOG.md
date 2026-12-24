@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [model explainers](families/README.md) covering release names, download choices and API differences.
+- Added GLM 5.4 Abliterated API details, two pinned GGUF options and a Kimi K3.2 Flash release tracker.
 - Added DeepSeek V4.1 Flash 1214 Uncensored, RouterHub's Hugging Face listing, and the 1214 vs 1017 comparison.
 - Added Wa1k3r's Qwen3.8 27B CODER GGUF with a pinned download, and listed LexiSuite in the local model guide after a community suggestion.
 

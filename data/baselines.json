@@ -1,5 +1,12 @@
 [
   {
+    "id": "glm-5.4-abliterated",
+    "release": "GLM-5.4 (Max)",
+    "source": "https://artificialanalysis.ai/models/glm-5-4",
+    "publisher": "Artificial Analysis",
+    "scores": {"Intelligence Index v5.1.1": 37}
+  },
+  {
     "id": "deepseek-v4.1-flash-1214-uncensored",
     "release": "DeepSeek V4.1 Flash 1214",
     "source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/blob/8108c1f477ea07125394e8be834696f6f9b13cfe/README.md",

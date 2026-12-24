@@ -8,6 +8,7 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent
 HOSTED_NAMES = {
+    "glm-5.4-abliterated": "GLM 5.4 Abliterated",
     "deepseek-v4.1-flash-1214-uncensored": "DeepSeek V4.1 Flash 1214 Uncensored",
     "deepseek-v4.1-flash-1017-abliterated": "DeepSeek V4.1 Flash 1017 Abliterated",
     "deepseek-v4.1-flash-abliterated": "DeepSeek V4.1 Flash Abliterated",
@@ -82,6 +83,7 @@ def render_index(catalogue, checkpoints):
         for w in sorted((w for w in checkpoints if w['family'] == family), key=lambda w: (-(w['downloads'] or 0), w['repoId'])):
             repo = w['repoId']
             lines.append(f"| [{repo}]({checkpoint_path(repo)}) · [HF]({hf(repo)}) | {w['format'] or 'See card'} | {count(w['downloads'])} |")
+    lines += ['', '## Upcoming community releases', '', '[Kimi K3.2 Flash](models/kimi-k3.2-flash/README.md) is available in Moonshot apps. See the release tracker for open weights and edited builds.']
     write('MODELS.md', lines)
 
 
@@ -116,11 +118,11 @@ def render_hosted(catalogue, checkpoints, baselines, leaderboards, artifacts):
         ]
         for repo in m['huggingFace']:
             build = by_repo[repo]
-            artifact = next((a for a in artifacts if a['repoId'] == repo), None)
-            if artifact:
-                size = storage(artifact['bytes'])
-                format_label = artifact['preset'] if artifact['preset'] != 'Safetensors' else build['format']
-                files = artifact_link(artifact)
+            packages = [a for a in artifacts if a['repoId'] == repo]
+            if packages:
+                size = '<br>'.join(storage(a['bytes']) for a in packages)
+                format_label = '<br>'.join(a['preset'] if a['preset'] != 'Safetensors' else build['format'] for a in packages)
+                files = artifact_link(packages[0])
             else:
                 size = 'No weights' if build['format'] == 'Config only' else 'See card'
                 format_label = build['format'] or 'See card'

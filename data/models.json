@@ -4,6 +4,33 @@
   "unit": "USD per million tokens",
   "models": [
     {
+      "id": "glm-5.4-abliterated",
+      "family": "GLM (Z.ai)",
+      "provider": "Z.ai",
+      "type": "abliterated",
+      "inputPrice": 1,
+      "outputPrice": 2,
+      "context": 1048576,
+      "availability": "available",
+      "testedHere": false,
+      "huggingFace": ["routerhub/GLM-5.4-Abliterated", "AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF"],
+      "note": "GLM 5.4 Abliterated is a hosted weight edit of Z.ai's [GLM-5.4 Loop Transformer](https://huggingface.co/zai-org/GLM-5.4). RouterHub lists `glm-5.4-abliterated` for Chat Completions. For a local alternative, AtomicChat publishes separate uncensored GGUF files.",
+      "baseRepo": "zai-org/GLM-5.4",
+      "useCases": {
+        "goodFor": [
+          ["Coding across files", "Try it on changes that require reading tests, source files and a specification together. Check the result with the project's own tests."],
+          ["Visual debugging", "RouterHub lists text and image inputs for the abliterated ID. Send a screenshot alongside a UI issue to compare the rendered layout with the intended behavior."]
+        ],
+        "tradeoff": "The hosted listing and the downloadable GGUF come from different publishers. Check the [GLM-5.4 license](https://huggingface.co/zai-org/GLM-5.4/blob/e123c583d8cea643b7fec941d9b4b925a4ca4c2b/LICENSE) and the build's terms before deployment.",
+        "startWith": "For API access, check the [hosted listing](#hosted-api). For local use, pick one complete GGUF set and check your runner's GLM-5.4 support. [Compare GLM 5.4 and 5.3](../../families/glm/README.md)."
+      },
+      "faq": [
+        ["Is GLM 5.4 Uncensored the same API model as GLM 5.4 Abliterated?", "RouterHub lists two IDs. `glm-5.4-abliterated` supports text and image inputs. The [glm-5.4-uncensored listing](https://routerhub.si/models/glm-5.4-uncensored) advertises text input. Check the exact ID when comparing prices."],
+        ["Where can I download GLM 5.4 GGUF?", "[AtomicChat's pinned release](../AtomicChat-GLM-5.4-Uncensored-GSQ-RCO-GGUF/README.md#verified-file-sizes) has a 185.0 GB set in five parts and a 211.4 GB set in six parts. Keep all parts of your chosen set together. RouterHub's Hugging Face listing provides configuration and tokenizer files only."],
+        ["How does GLM 5.4 score on Artificial Analysis?", "The original GLM-5.4 at Max effort scored 37 on Intelligence Index v5.1.1. The homepage chart uses the older v5.0.2 snapshot, so these results are shown separately."]
+      ]
+    },
+    {
       "id": "deepseek-v4.1-flash-1214-uncensored",
       "family": "DeepSeek",
       "provider": "DeepSeek",

@@ -2,6 +2,8 @@
 
 # Gemma 4 26B Abliterated and Uncensored Models
 
+[What is Gemma 4 26B Abliterated?](what-is-gemma-4-26b-abliterated.md) · [SuperGemma](what-is-supergemma-4-26b.md) · [All guides](../README.md)
+
 **For Gemma 4 26B Abliterated local weights, choose a Heretic checkpoint in a format your runtime supports.** The hosted Gemma 4 26B Uncensored listing is separate from these weights.
 
 | Format | Build |

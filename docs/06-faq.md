@@ -20,6 +20,14 @@ Heretic is the tool named by the publisher, not the original model or the downlo
 
 ## Downloading weights
 
+### Can I download Kimi K3.2 Flash Abliterated yet?
+
+The [Kimi K3.2 Flash tracker](../models/kimi-k3.2-flash/README.md#downloads) lists the app release and the current status of community weights. The linked uncensored model card has no downloadable weights at its pinned revision.
+
+### Which GLM 5.4 GGUF files do I need?
+
+For [AtomicChat's uncensored release](../models/AtomicChat-GLM-5.4-Uncensored-GSQ-RCO-GGUF/README.md#verified-file-sizes), choose the five IQ1_M files or the six IQ2_XXS files. The two sets are alternatives. [GLM 5.4 Abliterated API access](../models/glm-5.4-abliterated/README.md#hosted-api) requires no local download.
+
 ### Where can I download DeepSeek V4.1 Flash 1214 Uncensored?
 
 [RouterHub's 1214 Abliterated listing](../models/routerhub-DeepSeek-V4.1-Flash-1214-abliterated/README.md) has FP8 configuration files but no downloadable weights at the pinned revision. The **510.3 GB** figure is for the original 1214 weights. To try the edited model, check [RouterHub's hosted preview](../models/deepseek-v4.1-flash-1214-uncensored/README.md#hosted-api).

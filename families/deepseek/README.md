@@ -2,6 +2,8 @@
 
 # DeepSeek Abliterated and Uncensored Models
 
+[What is DeepSeek 1214 Abliterated?](what-is-deepseek-1214-abliterated.md) · [1017](what-is-deepseek-1017-abliterated.md) · [V4.1 Flash](what-is-deepseek-v4-1-flash-abliterated.md) · [V4 Flash and 0731](what-is-deepseek-v4-flash-abliterated.md) · [All guides](../README.md)
+
 **Looking for DeepSeek V4.1 Flash 1214?** Start with the [1214 Uncensored profile](../../models/deepseek-v4.1-flash-1214-uncensored/README.md) for the Hugging Face listing and hosted preview, or see [1214 vs 1017](../../comparisons/deepseek-1214-vs-1017.md) for DeepSeek's benchmark results.
 
 **Download DeepSeek V4.1 Flash 1017 Abliterated as [FP8 + FP4 safetensors](../../models/mrfakename-DeepSeek-V4.1-Flash-1017-abliterated/README.md), [GGUF](../../models/huihui-ai-Huihui-DeepSeek-V4.1-Flash-1017-abliterated-GGUF/README.md), or [MLX](../../models/apetersson-DeepSeek-V4.1-Flash-1017-Abliterated-MLX/README.md).** The older V4 Flash `0731` checkpoints are a different release. If you want an API rather than files, choose the exact hosted ID below.

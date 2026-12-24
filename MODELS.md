@@ -14,6 +14,7 @@ Sorted by listed output price. Rates are in USD per million tokens. Each profile
 | [DeepSeek V4.1 Flash 1017 Abliterated](models/deepseek-v4.1-flash-1017-abliterated/README.md) | $0.30 | $1.25 | 1,000,000 |
 | [DeepSeek V4.1 Flash Abliterated](models/deepseek-v4.1-flash-abliterated/README.md) | $0.30 | $1.25 | 1,000,000 |
 | [GLM 5.3 Abliterated](models/glm-5.3-abliterated/README.md) | $0.40 | $1.33 | 1,048,576 |
+| [GLM 5.4 Abliterated](models/glm-5.4-abliterated/README.md) | $1.00 | $2.00 | 1,048,576 |
 | [Kimi K3.1 Pro Abliterated](models/kimi-k3.1-pro-abliterated/README.md) | $1.40 | $2.80 | Not listed |
 
 [Pricing and specs source](https://routerhub.si/models.json). Exact rates are stored in [JSON](data/models.json).
@@ -42,9 +43,11 @@ Browse by family, then by downloads. Formats and license labels refer to the lin
 |---|---|---:|
 | [huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF](models/huihui-ai-Huihui-GLM-5.3-Flash-abliterated-GGUF/README.md) · [HF](https://huggingface.co/huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF) | GGUF | 482,810 |
 | [huihui-ai/Huihui-GLM-5.3-abliterated-GGUF](models/huihui-ai-Huihui-GLM-5.3-abliterated-GGUF/README.md) · [HF](https://huggingface.co/huihui-ai/Huihui-GLM-5.3-abliterated-GGUF) | GGUF | 69,305 |
+| [AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF](models/AtomicChat-GLM-5.4-Uncensored-GSQ-RCO-GGUF/README.md) · [HF](https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF) | GGUF | 5,073 |
 | [dealignai/GLM-5.3-Flash-UNCENSORED-FP8](models/dealignai-GLM-5.3-Flash-UNCENSORED-FP8/README.md) · [HF](https://huggingface.co/dealignai/GLM-5.3-Flash-UNCENSORED-FP8) | safetensors | 3,697 |
 | [grant-ai/GLM-5.3-Flash-Abliterated-MLX-4bit](models/grant-ai-GLM-5.3-Flash-Abliterated-MLX-4bit/README.md) · [HF](https://huggingface.co/grant-ai/GLM-5.3-Flash-Abliterated-MLX-4bit) | MLX 4-bit | 2,003 |
 | [audnai/penclaw-GLM-5.3-abliterated](models/audnai-penclaw-GLM-5.3-abliterated/README.md) · [HF](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated) | See card | 1,032 |
+| [routerhub/GLM-5.4-Abliterated](models/routerhub-GLM-5.4-Abliterated/README.md) · [HF](https://huggingface.co/routerhub/GLM-5.4-Abliterated) | Config only | 42 |
 | [AstoriasAI/GLM-5.3-Flash-Abliterated-MXFP4](models/AstoriasAI-GLM-5.3-Flash-Abliterated-MXFP4/README.md) · [HF](https://huggingface.co/AstoriasAI/GLM-5.3-Flash-Abliterated-MXFP4) | safetensors | 29 |
 
 ### Gemma
@@ -86,3 +89,7 @@ Browse by family, then by downloads. Formats and license labels refer to the lin
 | [huihui-ai/Huihui-Qwen3.8-27B-abliterated](models/huihui-ai-Huihui-Qwen3.8-27B-abliterated/README.md) · [HF](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated) | safetensors | 120,536 |
 | [lyf/Qwen3.8-27B-Huihui-Abliterated-NInfer-NVFP4](models/lyf-Qwen3.8-27B-Huihui-Abliterated-NInfer-NVFP4/README.md) · [HF](https://huggingface.co/lyf/Qwen3.8-27B-Huihui-Abliterated-NInfer-NVFP4) | NInfer | 2,341 |
 | [Wa1k3r/Qwen3.8-27b-CODER-4q_xs-24GB-262k-Optimalcardfit](models/Wa1k3r-Qwen3.8-27b-CODER-4q_xs-24GB-262k-Optimalcardfit/README.md) · [HF](https://huggingface.co/Wa1k3r/Qwen3.8-27b-CODER-4q_xs-24GB-262k-Optimalcardfit) | GGUF | 383 |
+
+## Upcoming community releases
+
+[Kimi K3.2 Flash](models/kimi-k3.2-flash/README.md) is available in Moonshot apps. See the release tracker for open weights and edited builds.

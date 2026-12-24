@@ -2,6 +2,8 @@
 
 # Qwen Abliterated Models and GGUF Downloads
 
+[What is Qwen3.5 Abliterated?](what-is-qwen-3-5-abliterated.md) · [3.6 35B](what-is-qwen-3-6-35b-abliterated.md) · [3.8 27B](what-is-qwen-3-8-27b-abliterated.md) · [Flash-Next](what-is-qwen-3-8-flash-next-abliterated.md) · [All guides](../README.md)
+
 **Choose a Qwen base checkpoint first, then pick a quantization for your machine.** Qwen3.8 27B and Qwen3.6 35B A3B are different releases, not two formats of the same model.
 
 | Release | Example community build |

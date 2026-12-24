@@ -4,6 +4,7 @@
 
 ## Start here
 
+- [What is an abliterated model?](families/README.md) Guides to individual releases, file formats and hosted names
 - [Model index](MODELS.md): hosted variants and Hugging Face builds grouped by family
 - [Checkpoint sizes and formats](CHECKPOINTS.md): revision-pinned FP8, MXFP4, NVFP4, BF16, GGUF and MLX files
 - [Comparisons](comparisons/README.md): original release matchups and a separate hosted API case study
@@ -23,6 +24,8 @@
 
 ## Model families
 
+- [GLM 5.4 Abliterated](models/glm-5.4-abliterated/README.md): hosted API, GGUF options and the original model's benchmark
+- [Kimi K3.2 Flash](models/kimi-k3.2-flash/README.md): app availability, API plans and status of abliterated weights
 - [GLM 5.3 Abliterated and Flash](families/glm/README.md): GGUF, MLX, model IDs and side-by-side benchmarks
 - [Kimi K3.1 Pro Abliterated](families/kimi/README.md): original release, hosted ID and community weights
 - [DeepSeek V4.1 Flash 1214 Uncensored](models/deepseek-v4.1-flash-1214-uncensored/README.md): hosted API ID, RouterHub FP8 config and original-release baselines

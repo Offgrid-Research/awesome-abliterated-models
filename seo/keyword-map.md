@@ -4,6 +4,8 @@ The home page introduces the hub. A reader looking for a specific model or compa
 
 | Reader is looking for | Destination |
 |---|---|
+| GLM 5.4 Abliterated API or Uncensored GGUF | [GLM 5.4 hosted ID and files](../models/glm-5.4-abliterated/README.md) |
+| Kimi K3.2 Flash Abliterated or Uncensored downloads | [Flash release tracker](../models/kimi-k3.2-flash/README.md) |
 | Abliterated models or uncensored model list | [Model index](../MODELS.md) |
 | Abliterated vs uncensored vs jailbreak | [What the labels mean](../docs/02-abliterated-vs-uncensored.md) |
 | GLM 5.3 Abliterated or GLM 5.3 Flash GGUF | [GLM downloads and model IDs](../families/glm/README.md) |

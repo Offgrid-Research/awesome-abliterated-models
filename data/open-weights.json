@@ -4,6 +4,18 @@
   "note": "Downloads and likes are the values returned by the Hugging Face API. Downloads are not a benchmark score. Follow the model card for license terms.",
   "builds": [
     {
+      "repoId": "routerhub/GLM-5.4-Abliterated", "family": "GLM", "format": "Config only",
+      "downloads": 42, "likes": 1, "baseModel": "zai-org/GLM-5.4", "license": "other",
+      "revision": "4d66168ff227d18a96395144b7690604562487fa",
+      "note": "RouterHub publishes the configuration, tokenizer and chat template here. For model access, see the [GLM 5.4 Abliterated API profile](../glm-5.4-abliterated/README.md#hosted-api)."
+    },
+    {
+      "repoId": "AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF", "family": "GLM", "format": "GGUF",
+      "downloads": 5073, "likes": 93, "baseModel": "zai-org/GLM-5.4-BF16", "license": "other",
+      "revision": "b04203c9b2245db6932e1792c597ae6b2e25a4b6",
+      "note": "AtomicChat publishes two ungated GGUF sets derived from GLM-5.4-BF16. Download all numbered parts of one set. Check the [GLM-5.4 license](https://huggingface.co/zai-org/GLM-5.4/blob/e123c583d8cea643b7fec941d9b4b925a4ca4c2b/LICENSE) and the publisher's terms."
+    },
+    {
       "repoId": "routerhub/DeepSeek-V4.1-Flash-1214-abliterated",
       "family": "DeepSeek",
       "format": "Config only",

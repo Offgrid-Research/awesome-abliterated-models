@@ -1,11 +1,16 @@
 [← Model index](../../MODELS.md) · [Rankings](../../RANKINGS.md)
 
-# GLM 5.3 Abliterated and Uncensored Models
+# GLM 5.4 and 5.3 Abliterated and Uncensored Models
+
+[What is GLM 5.4 Abliterated?](what-is-glm-5-4-abliterated.md) · [GLM 5.3](what-is-glm-5-3-abliterated.md) · [GLM 5.3 Flash](what-is-glm-5-3-flash-abliterated.md) · [All guides](../README.md)
+
+**[GLM 5.4 Abliterated](../../models/glm-5.4-abliterated/README.md)** accepts text and images through RouterHub's `glm-5.4-abliterated` listing. The separate `glm-5.4-uncensored` ID lists text input. For local use, AtomicChat publishes two uncensored GGUF sets.
 
 **GLM 5.3 Abliterated and GLM 5.3 Flash Abliterated have different weights.** There are community GGUF builds for both, plus a 4-bit MLX port for Flash. The API ID and downloadable repo ID are not interchangeable.
 
 | Release | Hosted profile | Download |
 |:--|:--|:--|
+| GLM 5.4 | [GLM 5.4 Abliterated API](../../models/glm-5.4-abliterated/README.md#hosted-api) | [AtomicChat GGUF: 185.0 or 211.4 GB](../../models/AtomicChat-GLM-5.4-Uncensored-GSQ-RCO-GGUF/README.md#verified-file-sizes) |
 | GLM 5.3 | [GLM 5.3 Abliterated](../../models/glm-5.3-abliterated/README.md) | [Huihui GGUF](../../models/huihui-ai-Huihui-GLM-5.3-abliterated-GGUF/README.md) · [Audn checkpoint](../../models/audnai-penclaw-GLM-5.3-abliterated/README.md) |
 | GLM 5.3 Flash | [GLM 5.3 Flash Abliterated](../../models/glm-5.3-flash-abliterated/README.md) | [FP8](../../models/dealignai-GLM-5.3-Flash-UNCENSORED-FP8/README.md) · [MXFP4 + FP8](../../models/AstoriasAI-GLM-5.3-Flash-Abliterated-MXFP4/README.md) · [GGUF](../../models/huihui-ai-Huihui-GLM-5.3-Flash-abliterated-GGUF/README.md) · [MLX](../../models/grant-ai-GLM-5.3-Flash-Abliterated-MLX-4bit/README.md) |
 

@@ -1,6 +1,10 @@
 [← Model index](../../MODELS.md) · [Rankings](../../RANKINGS.md)
 
-# Kimi K3.1 Pro Abliterated and Uncensored Models
+# Kimi K3.2 Flash and K3.1 Pro: Abliterated and Uncensored Models
+
+[What is Kimi K3.2 Flash?](what-is-kimi-k3-2-flash.md) · [K3.1 Pro Abliterated](what-is-kimi-k3-1-pro-abliterated.md) · [All guides](../README.md)
+
+**[Kimi K3.2 Flash release tracker](../../models/kimi-k3.2-flash/README.md):** Moonshot has released the original in its apps. The tracker separates announced API pricing from downloadable weights and community edits.
 
 **Download Kimi K3.1 Pro Abliterated from [Yeta Labs on Hugging Face](https://huggingface.co/yetalabs/Kimi-K3.1-Pro-abliterated).** This ungated community build has 96 safetensors shards totaling **1.56 TB**. [Audn](../../models/audnai-penclaw-Kimi-K3.1-pro-unrestricted/README.md) and [Lyber](../../models/lyber-ai-Kimi-K3.1-Pro-UNCENSORED-MXFP4/README.md) publish separately gated builds. Moonshot's official weights are the original release, not any of these edits.
 
