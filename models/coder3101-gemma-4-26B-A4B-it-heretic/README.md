@@ -4,7 +4,7 @@
 
 A Heretic edit of Google's instruction-tuned Gemma 4 26B A4B release. The file tree contains the safetensors checkpoint, not a GGUF.
 
-**[Model card](https://huggingface.co/coder3101/gemma-4-26B-A4B-it-heretic)** · **[Files](https://huggingface.co/coder3101/gemma-4-26B-A4B-it-heretic/tree/e6d09d5c434a5e91326ce9d779786a91e7aaae35)**
+**[Model card](https://huggingface.co/coder3101/gemma-4-26B-A4B-it-heretic)** · **[Files](https://huggingface.co/coder3101/gemma-4-26B-A4B-it-heretic/tree/d096af50addd344cb60b9cbf7cf32d1228f9d536)**
 
 | Field | Value |
 |---|---|
@@ -12,7 +12,7 @@ A Heretic edit of Google's instruction-tuned Gemma 4 26B A4B release. The file t
 | Format | safetensors |
 | Parent checkpoint | [google/gemma-4-26B-A4B-it](https://huggingface.co/google/gemma-4-26B-A4B-it) |
 | Reported license label | apache-2.0 |
-| Downloads | 1,134 |
+| Downloads | 1,089 |
 | Likes | 115 |
 
 ## Verified file sizes

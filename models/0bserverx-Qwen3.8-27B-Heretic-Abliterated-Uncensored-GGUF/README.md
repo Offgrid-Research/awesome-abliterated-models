@@ -12,8 +12,8 @@ Published by **0bserverx** on Hugging Face.
 | Format | GGUF |
 | Parent checkpoint | [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) |
 | Reported license label | apache-2.0 |
-| Downloads | 5,499,558 |
-| Likes | 1,050 |
+| Downloads | 6,262,598 |
+| Likes | 1,096 |
 
 ## Verified file sizes
 

@@ -12,7 +12,7 @@ RouterHub's pinned 1214 Abliterated repository contains configuration and docume
 | Format | Config only |
 | Parent checkpoint | [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) |
 | Reported license label | mit |
-| Downloads | 293 |
+| Downloads | 339 |
 | Likes | 5 |
 
 ## Before downloading

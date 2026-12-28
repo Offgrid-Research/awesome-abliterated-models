@@ -12,7 +12,7 @@ Published by **huihui-ai** on Hugging Face.
 | Format | GGUF |
 | Parent checkpoint | [zai-org/GLM-5.3](https://huggingface.co/zai-org/GLM-5.3) |
 | Reported license label | mit |
-| Downloads | 69,305 |
+| Downloads | 71,988 |
 | Likes | 107 |
 
 ## Before downloading

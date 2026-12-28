@@ -12,8 +12,8 @@ Published by **audnai** on Hugging Face.
 | Format | safetensors |
 | Parent checkpoint | [moonshotai/Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
 | Reported license label | other |
-| Downloads | 1,171 |
-| Likes | 424 |
+| Downloads | 783 |
+| Likes | 444 |
 
 **Gated files:** publisher approval required.
 

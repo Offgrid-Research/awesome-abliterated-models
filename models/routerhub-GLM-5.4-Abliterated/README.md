@@ -12,8 +12,8 @@ RouterHub publishes the configuration, tokenizer and chat template here. For mod
 | Format | Config only |
 | Parent checkpoint | [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) |
 | Reported license label | other |
-| Downloads | 42 |
-| Likes | 1 |
+| Downloads | 93 |
+| Likes | 2 |
 
 ## Before downloading
 

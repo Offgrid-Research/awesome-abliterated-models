@@ -12,8 +12,8 @@ Published by **mradermacher** on Hugging Face.
 | Format | GGUF |
 | Parent checkpoint | [huihui-ai/Huihui-Qwen3.5-9B-abliterated](https://huggingface.co/huihui-ai/Huihui-Qwen3.5-9B-abliterated) |
 | Reported license label | apache-2.0 |
-| Downloads | 626,996 |
-| Likes | 162 |
+| Downloads | 820,438 |
+| Likes | 178 |
 
 ## Verified file sizes
 

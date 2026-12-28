@@ -12,8 +12,8 @@ Published by **huihui-ai** on Hugging Face.
 | Format | GGUF |
 | Parent checkpoint | [deepseek-ai/DeepSeek-V4-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash) |
 | Reported license label | mit |
-| Downloads | 1,011,092 |
-| Likes | 189 |
+| Downloads | 1,112,138 |
+| Likes | 194 |
 
 ## Before downloading
 

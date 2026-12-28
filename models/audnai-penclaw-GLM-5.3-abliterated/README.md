@@ -12,8 +12,8 @@ Published by **audnai** on Hugging Face.
 | Format | See model card |
 | Parent checkpoint | See model card |
 | Reported license label | other |
-| Downloads | 1,032 |
-| Likes | 622 |
+| Downloads | 1,206 |
+| Likes | 626 |
 
 **Gated files:** publisher approval required.
 

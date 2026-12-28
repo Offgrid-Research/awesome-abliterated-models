@@ -12,8 +12,8 @@ AtomicChat publishes two ungated GGUF sets derived from GLM-5.4-BF16. Download a
 | Format | GGUF |
 | Parent checkpoint | [zai-org/GLM-5.4-BF16](https://huggingface.co/zai-org/GLM-5.4-BF16) |
 | Reported license label | other |
-| Downloads | 5,073 |
-| Likes | 93 |
+| Downloads | 59,995 |
+| Likes | 240 |
 
 ## Verified file sizes
 
